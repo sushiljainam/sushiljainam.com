@@ -1,63 +1,141 @@
-<html>
-    <head>
-        <link rel="shortcut icon" href="./sushil_logo_4.ico" type="image/x-icon">
-        <title>sushiljainam</title>
-        <link href='https://fonts.googleapis.com/css?family=Roboto' rel='stylesheet' type='text/css'>
-        <style type="text/css">
-            html *
-            {
-            color: #000 !important;
-            font-family: 'Roboto', sans-serif !important;
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" href="./sushil_logo_4.ico" type="image/x-icon">
+    <title>sushiljainam</title>
+    <meta name="description" content="Sushil Jain (sushiljainam): links, web tools and Android apps.">
+    <link href="https://fonts.googleapis.com/css?family=Roboto:400,500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #ccc;
+            --card: #f4f4f4;
+            --text: #111;
+            --muted: #555;
+            --accent: #1f7a4a;
+            --border: #b5b5b5;
+            --hover: #e9e9e9;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #1b1d20;
+                --card: #26292d;
+                --text: #eee;
+                --muted: #a5a9ae;
+                --accent: #2ea866;
+                --border: #3a3e43;
+                --hover: #2f3338;
             }
-            body {
-            margin : 0;
-            }
-            .outer-container {
-            display: table;
+        }
+        * { box-sizing: border-box; }
+        html, body { height: 100%; }
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: 'Roboto', system-ui, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px 16px;
+        }
+        .card {
             width: 100%;
-            height: 100%;
-            background: #ccc;
-            }
-            .inner-container {
-            display: table-cell;
-            vertical-align: middle;
-            text-align: center;
-            }
-            .centered-content {
+            max-width: 420px;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 28px 24px 22px;
+        }
+        h1 { margin: 0; font-size: 26px; font-weight: 500; }
+        .handle { margin: 2px 0 18px; color: var(--muted); font-size: 15px; }
+        a { color: inherit; text-decoration: none; }
+        .social { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+        .social a {
+            font-size: 14px;
+            padding: 6px 12px;
+            border: 1px solid var(--border);
+            border-radius: 999px;
+        }
+        .social a:hover { border-color: var(--accent); color: var(--accent); }
+        .label {
+            font-size: 12px;
+            letter-spacing: .08em;
+            text-transform: uppercase;
+            color: var(--muted);
+            margin: 0 0 8px;
+        }
+        .projects { display: grid; gap: 10px; margin-bottom: 22px; }
+        .project {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 14px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+        }
+        .project:hover { background: var(--hover); border-color: var(--accent); }
+        .project .icon { font-size: 26px; line-height: 1; }
+        .project .body { flex: 1; min-width: 0; }
+        .project .title { font-weight: 500; font-size: 16px; }
+        .project .desc { font-size: 13px; color: var(--muted); margin-top: 3px; }
+        .project .arrow { color: var(--accent); font-size: 18px; }
+        .mail {
             display: inline-block;
-            text-align: center;
-            background: #ccc;
-            padding : 20px;
-            border : 1px solid #ccc;
-            }
-        </style>
-    </head>
-    <body>
-        <div class="outer-container">
-            <div class="inner-container">
-                <div class="centered-content">
-                    <h2>sushiljainam</h2>
-                    <center>
-                        <a rel="external" target="_blank" href="https://github.com/sushiljainam">g</a> | 
-                        <a rel="external" target="_blank" href="https://stackoverflow.com/story/sushiljainam">s</a> | 
-                        <a rel="external" target="_blank" href="https://facebook.com/sushiljainam">f</a> | 
-                        <a rel="external" target="_blank" href="https://linkedin.com/in/sushiljainam">in</a> | 
-                        <a rel="external" target="_blank" href="https://twitter.com/sushiljainam">t</a> | 
-                        <a rel="external" target="_blank" href="https://bit.ly/sushil-resume">resume</a>
-                    </center>
-                    <h4><a href="mailto:gmail@sushiljainam.com?Subject=about%20sushiljainam.com">gmail@sushiljainam.com</a></h4>
-                </div>
-            </div>
+            font-size: 14px;
+            color: var(--muted);
+            border-top: 1px solid var(--border);
+            padding-top: 14px;
+            width: 100%;
+        }
+        .mail:hover { color: var(--accent); }
+    </style>
+</head>
+<body>
+    <main class="card">
+        <h1>Sushil Jain</h1>
+        <p class="handle">@sushiljainam</p>
+
+        <nav class="social" aria-label="Profiles">
+            <a rel="external" target="_blank" href="https://github.com/sushiljainam">GitHub</a>
+            <a rel="external" target="_blank" href="https://linkedin.com/in/sushiljainam">LinkedIn</a>
+            <a rel="external" target="_blank" href="https://stackoverflow.com/story/sushiljainam">Stack Overflow</a>
+            <a rel="external" target="_blank" href="https://twitter.com/sushiljainam">Twitter</a>
+            <a rel="external" target="_blank" href="https://facebook.com/sushiljainam">Facebook</a>
+            <a rel="external" target="_blank" href="https://bit.ly/sushil-resume">Resume</a>
+        </nav>
+
+        <p class="label">Things I made</p>
+        <div class="projects">
+            <a class="project" target="_blank" href="https://tools.sushiljainam.com/">
+                <span class="icon" aria-hidden="true">🛠️</span>
+                <span class="body">
+                    <span class="title">Tools</span>
+                    <span class="desc">PDF crop, print calendar, loan &amp; grocery calculators, small games. Work offline.</span>
+                </span>
+                <span class="arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="project" target="_blank" href="/apks/">
+                <span class="icon" aria-hidden="true">📱</span>
+                <span class="body">
+                    <span class="title">Android apps</span>
+                    <span class="desc">Taash, Siddhi Chess, Household. APKs to download and install.</span>
+                </span>
+                <span class="arrow" aria-hidden="true">→</span>
+            </a>
         </div>
-    </body>
+
+        <a class="mail" href="mailto:gmail@sushiljainam.com?Subject=about%20sushiljainam.com">✉ gmail@sushiljainam.com</a>
+    </main>
+
     <script>
         (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
         (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
         m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
         })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
-        
         ga('create', 'UA-69566285-4', 'auto');
         ga('send', 'pageview');
-        
     </script>
+</body>
 </html>
